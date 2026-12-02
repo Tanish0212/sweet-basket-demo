@@ -12,8 +12,8 @@ const SHOP = {
   "phoneHref": "tel:+971562469913",
   "phoneIntl": "+971562469913",
   "whatsappNumber": "971562469913",
-  "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Sweet+Basket+31B+Street+Al+Karama+Dubai",
-  "reviewsUrl": "https://www.google.com/maps/search/?api=1&query=Sweet+Basket+31B+Street+Al+Karama+Dubai",
+  "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Sweet+Basket&query_place_id=ChIJYepzvN5DXz4R8zgNBpURmpU",
+  "reviewsUrl": "https://search.google.com/local/reviews?placeid=ChIJYepzvN5DXz4R8zgNBpURmpU",
   "mapEmbedUrl": "https://maps.google.com/maps?q=Sweet%20Basket%2C%2031B%20Street%2C%20Al%20Karama%2C%20Dubai&output=embed",
   "address": {
     "street": "Shop 27, 31B Street, MBA Property, Al Karama, Dubai",
@@ -223,7 +223,7 @@ const SHOP = {
         "g0": "Every day"
       },
       "mentions": [
-        "Their famous gulab jamun",
+        "The best gulab jamun they’ve tasted",
         "Masala poori and payasam",
         "Friendly staff"
       ],
@@ -289,7 +289,7 @@ const SHOP = {
       "credit": "تصميم الموقع: {credit}",
       "pageTitle": "سويت باسكت · حلويات ووجبات كيرالا · الكرامة",
       "metaDescription": "حلويات ووجبات خفيفة من كيرالا في الكرامة، من الغولاب جامون إلى المسالا بوري والباياسام. مفتوح يوميًا حتى منتصف الليل. تقييم 4.4 على جوجل.",
-      "demoBanner": "نسخة تجريبية – صُممت خصيصًا لـسويت باسكت. ليست الموقع الرسمي بعد.",
+      "demoBanner": "نسخة تجريبية – صُممت خصيصًا من أجل سويت باسكت. هذا ليس الموقع الرسمي بعد.",
       "heroName": "سويت باسكت",
       "waMessage": "مرحبًا سويت باسكت، وجدتكم عبر موقعكم الإلكتروني وأودّ الاستفسار عن خدماتكم.",
       "waMessageAbout": "مرحبًا سويت باسكت، وجدتكم عبر موقعكم الإلكتروني وأودّ الاستفسار عن {service}.",
@@ -300,7 +300,7 @@ const SHOP = {
         "g0": "يوميًا"
       },
       "mentions": [
-        "الغولاب جامون الشهير",
+        "أفضل غولاب جامون تذوّقوه",
         "المسالا بوري والباياسام",
         "فريق ودود"
       ],
